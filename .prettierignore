@@ -1,0 +1,6 @@
+.prettierignore
+.gitignore
+*.sh
+**/githooks
+**/dist
+*.png
